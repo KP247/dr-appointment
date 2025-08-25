@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Book Appointment</h1>
+    <nav>
+      <a href="home.html">🏠 Home</a>
+      <a href="view.html">📋 View Appointments</a>
+      <a href="index.html" onclick="logoutUser()">🚪 Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <form id="appointmentForm" onsubmit="return addData()">
+        <label>Full Name:</label>
+        <input type="text" id="dataName" placeholder="Enter name" required>
+
+        <label>Age:</label>
+        <input type="number" id="dataAge" placeholder="Enter age" required>
+
+        <label>Gender:</label>
+        <select id="dataGender" required>
+          <option value="">Select gender</option>
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+
+        <label>Doctor:</label>
+        <input type="text" id="dataDoctor" placeholder="Enter doctor's name" required>
+
+        <label>Date:</label>
+        <input type="date" id="dataDate" required>
+
+        <label>Time:</label>
+        <input type="time" id="dataTime" required>
+
+        <label>Problem Description:</label>
+        <textarea id="dataProblem" placeholder="Enter problem" required></textarea>
+
+        <button type="submit">Book Appointment</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Appointment System | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

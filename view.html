@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>View Appointments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Appointments List</h1>
+    <nav>
+      <a href="home.html">🏠 Home</a>
+      <a href="appointment.html">➕ Book Appointment</a>
+      <a href="index.html" onclick="logoutUser()">🚪 Logout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <h2>Filter Appointments</h2>
+      <input type="text" id="search" placeholder="Search by patient name..." onkeyup="filterData()">
+    </section>
+
+    <section class="form-container">
+      <h2>All Appointments</h2>
+      <ul id="dataList"></ul>
+    </section>
+  </main>
+
+  <footer>
+  <p>&copy; 2025 Doctor Appointment System | 
+     <a href="home.html">Home</a> | 
+     <a href="appointment.html">Book Appointment</a> | 
+     <a href="view.html">View Appointments</a>
+  </p>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
